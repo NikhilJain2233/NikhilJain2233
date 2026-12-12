@@ -1,5 +1,5 @@
 <!-- Animated banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:36BCF7&height=180&section=header&text=Nikhil%20Jain&fontColor=ffffff&fontSize=48&fontAlignY=38&animation=fadeIn&desc=Backend-oriented%20Software%20Engineer&descSize=18&descAlignY=60" alt="Nikhil Jain banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=140&section=header&text=Nikhil%20Jain&fontColor=ffffff&fontSize=44&fontAlignY=42&desc=Backend-oriented%20Software%20Engineer&descColor=ffffff&descSize=16&descAlignY=68" alt="Nikhil Jain banner" />
 
 <div align="center">
 
@@ -100,4 +100,4 @@ I'm preparing my first upstream contributions, targeting established repositorie
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0f172a&height=100&section=footer" alt="footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=30&section=footer" alt="footer" />
