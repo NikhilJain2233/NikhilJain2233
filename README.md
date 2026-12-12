@@ -1,126 +1,103 @@
-# Nikhil Jain
+<!-- Animated banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:36BCF7&height=180&section=header&text=Nikhil%20Jain&fontColor=ffffff&fontSize=48&fontAlignY=38&animation=fadeIn&desc=Backend-oriented%20Software%20Engineer&descSize=18&descAlignY=60" alt="Nikhil Jain banner" />
 
-Computer Science undergraduate and backend-oriented software engineer focused on
-building reliable APIs, data-backed applications, and practical AI workflows.
-My interests include backend engineering, distributed systems, cloud-native
-infrastructure, open-source software, and embedded systems and IoT.
+<div align="center">
 
-## Technical Skills
+<a href="https://github.com/NikhilJain2233/NikhilJain2233">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+reliable+APIs+%26+data-backed+apps;Designing+backend+systems+with+clean+architecture;Experimenting+with+AI+agent+workflows;Curious+about+distributed+systems+%26+IoT" alt="Typing animation" />
+</a>
 
-**Languages**
+<br/>
 
-- Python
-- JavaScript
-- TypeScript
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-jain-1b0a08278/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-nikhil-eta.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NikhilJain2233)
 
-**Backend**
+</div>
 
-- Node.js
-- Express.js
-- FastAPI
-- REST APIs
-- JWT authentication
-- Role-based access control
-- Prisma ORM
+---
 
-**Frontend**
+## 👋 About
 
-- React
-- Next.js
-- Tailwind CSS
+Computer Science undergraduate focused on **backend engineering**, building reliable APIs, data-backed applications, and practical AI workflows. I like understanding how things work under the hood and writing code that stays maintainable.
 
-**Databases and Messaging**
+- 🔧 Backend engineering, API design, and relational databases
+- 🤖 AI-assisted workflows with validated, constrained execution
+- 🌐 Interested in distributed systems and cloud-native infrastructure
+- 📡 Exploring embedded systems and IoT
 
-- PostgreSQL
-- SQLite
+---
 
-**Tools**
+## ⚙️ Tech Stack
 
-- Git
-- GitHub
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" alt="Languages" align="center" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma&theme=dark" alt="Backend" align="center" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Frontend" align="center" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" alt="Databases" align="center" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Tools" align="center" /> |
+| **AI Engineering** | `OpenRouter API` · `Agent workflows` · `Strategy validation` · `Backtesting` |
 
-**AI Engineering**
+---
 
-- OpenRouter API integration
-- Agent workflows
-- Strategy validation and backtesting
+## 🚀 Featured Projects
 
-## Featured Projects
+### 🥄 [Spoon CRM](https://github.com/NikhilJain2233/Spoon-Crm) · [Live Demo](https://spoon-crm.vercel.app)
+A role-aware platform for managing companies, departments, employees, projects, and tasks.
 
-### [Spoon CRM](https://github.com/NikhilJain2233/Spoon-Crm)
+- JWT authentication, password hashing, and role-based access control
+- Multi-tenant company data isolation
+- Layered backend: routes → middleware → controllers → services → data access
+- Transactional employee operations and task history
 
-**Problem:** Small organizations need a centralized, role-aware system for
-managing companies, departments, employees, projects, and tasks.
+`React` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `Zod` `Tailwind CSS`
 
-**Architecture:** React and TypeScript client; Node.js and Express REST API;
-Prisma ORM; PostgreSQL. The backend separates routes, middleware,
-controllers, services, validation, and database access.
+### 📈 [Trading Bot](https://github.com/NikhilJain2233/Trading-Bot-)
+Evaluate strategy ideas against local historical market data before any paper or live trading.
 
-**Technology:** React, TypeScript, Node.js, Express.js, Prisma, PostgreSQL,
-JWT, Zod, and Tailwind CSS.
+- AI agent (via OpenRouter) generates moving-average strategies from natural language
+- Constrained strategy validation before anything executes
+- Deterministic historical backtesting
+- Alpaca price ingestion, SQLite store, and unit tests for API errors and strategy behavior
 
-**Implemented features:** Authentication, password hashing, protected routes,
-role-based access, company data isolation, departments, employees, projects,
-tasks, and task history.
+`Python` `FastAPI` `SQLite` `React` `Alpaca` `OpenRouter`
 
-**Engineering focus:** Multi-tenant data isolation, role enforcement,
-transactional employee operations, and layered backend organization.
+### ⭐ [Store Rating Platform](https://github.com/NikhilJain2233/gamified-locality-rating-)
+A multi-role store discovery and rating app with separate flows for admins, store owners, and users.
 
-**Live demo:** [Spoon CRM](https://spoon-crm.vercel.app)
+- Role-based authentication and authorization middleware
+- Store search and sorting, one-to-five ratings, and owner analytics
+- Relational rating data with input validation
 
-### [Trading Bot](https://github.com/NikhilJain2233/Trading-Bot-)
+`React` `Node.js` `Express` `Prisma` `PostgreSQL` `JWT`
 
-**Problem:** Evaluate strategy ideas against local historical market data before
-considering any paper-trading or live-trading workflow.
+---
 
-**Architecture:** FastAPI service with an SQLite market-data store, a React
-dashboard, and a strategy-agent workflow that generates, validates, and
-backtests moving-average strategies.
+## 🌱 Currently Exploring
 
-**Technology:** Python, FastAPI, SQLite, React, Alpaca market data, and
-OpenRouter.
+`Redis` · `Docker` · `Linux` · `MQTT` · `ESP32` · `System design` · `Asynchronous communication` · `LLM-powered apps`
 
-**Implemented features:** Stock and price APIs, historical price ingestion,
-strategy generation, constrained strategy validation, historical backtesting,
-and unit tests for API errors and strategy behavior.
+---
 
-**Engineering focus:** Input validation, external-API error handling,
-deterministic backtesting logic, and testable workflow boundaries.
+## 🤝 Open Source
 
-**Live demo:** Not currently available.
+I'm preparing my first upstream contributions, targeting established repositories with clear contribution guides and reproducible test environments. I'll list pull requests here once they're merged.
 
-### [Store Rating Platform](https://github.com/NikhilJain2233/gamified-locality-rating-)
+---
 
-**Problem:** Connect administrators, normal users, and store owners in a
-store-discovery and rating workflow with role-specific permissions.
+## 📊 GitHub Stats
 
-**Architecture:** React client and Express REST API backed by PostgreSQL with
-Prisma. Role middleware separates administrator, owner, and normal-user actions.
+<div align="center">
 
-**Technology:** JavaScript, React, Node.js, Express.js, Prisma, PostgreSQL,
-JWT, and validation middleware.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=NikhilJain2233&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NikhilJain2233&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
 
-**Implemented features:** Role-based authentication, store and user management,
-store search and sorting, one-to-five ratings, owner analytics, password
-updates, and validation.
+<img src="https://streak-stats.demolab.com?user=NikhilJain2233&theme=transparent&hide_border=true" alt="GitHub streak" />
 
-**Engineering focus:** Role authorization, input validation, backend API
-organization, and relational rating data.
+<!-- Optional: requires the Platane/snk GitHub Action to generate the "output" branch -->
+<img src="https://raw.githubusercontent.com/NikhilJain2233/NikhilJain2233/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
-**Live demo:** Not currently available.
+</div>
 
-## Open-Source Contributions
-
-No verified external pull requests are listed in my public GitHub activity at
-this time. Personal-repository pull requests are not counted as open-source
-contributions.
-
-I am targeting established repositories with clear contribution guides, maintainable
-issue scopes, and reproducible test environments. Before claiming a contribution,
-I will publish the upstream pull request URL and its merge status.
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/nikhil-jain-1b0a08278/)
-- [Portfolio](https://portfolio-nikhil-eta.vercel.app/)
-- [GitHub](https://github.com/NikhilJain2233)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0f172a&height=100&section=footer" alt="footer" />
