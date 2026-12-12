@@ -95,8 +95,10 @@ I'm preparing my first upstream contributions, targeting established repositorie
 
 <img src="https://streak-stats.demolab.com?user=NikhilJain2233&theme=transparent&hide_border=true" alt="GitHub streak" />
 
-<!-- Optional: requires the Platane/snk GitHub Action to generate the "output" branch -->
-<img src="https://raw.githubusercontent.com/NikhilJain2233/NikhilJain2233/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NikhilJain2233/NikhilJain2233/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/NikhilJain2233/NikhilJain2233/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
+</picture>
 
 </div>
 
